@@ -2,7 +2,7 @@
 
 I'm a fractional operations manager & strategist working under **Velette Lauren**.
 
-I've built and run several businesses of my own, so I know what it's like to own a small or medium-sized business and juggle everything yourself. When you step away, things start to fall apart. After moving to a tropical island and becoming a mama, I now help owners who are where I was. I take the operations off their plate and make their lives 100% easier, without the cost and commitment of a full-time hire.
+I've built and run several businesses of my own, so I know what it's like to own a small or medium sized business and juggle everything yourself. When you step away, things start to fall apart. After moving to a tropical island and becoming a mama, I now help owners who are where I was. I take the operations off their plate and make their lives 100% easier, without the cost and commitment of a full time hire.
 
 ### Currently
 - 🗂️ Working with small businesses to get their operations in order, starting with their Google Workspace: structure, naming, sharing, house rules
